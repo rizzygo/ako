@@ -192,13 +192,31 @@
   }
 
   // ---------- Onde cada peça do estado fica, em unidades da grade ----------
-  var K = 7.6, NOS = [[0, 0], [K, -K], [2 * K, -2 * K]];
+  // Dois arranjos: largo (nodes lado a lado) e estreito (nodes empilhados, para o celular).
+  var K = 7.6;
   var SL = [[1.4, 1.3], [4.3, 1.3], [7.2, 1.3], [1.4, 3.9], [4.3, 3.9], [7.2, 3.9]];
-  var CP = at(30, -17), CPO = [[2.7, 2.7], [2.7, -2.7], [-2.7, 2.7], [-2.7, -2.7]];
   var COMP = [['api', 'API server', 'api'], ['etcd', 'etcd', 'db'], ['sched', 'scheduler', 'cal'], ['ctrl', 'controller', 'loop']];
-  var LUGAR = {
-    kubectl: at(3, -10), usuarios: at(5, -21), ingress: at(10.5, -13.5), svc: at(16.9, -6.1),
-    cm: at(9, -16), secret: at(18, -14), hpa: at(-5, -6.1), pvc: at(9, -14), pv: at(26, -6)
+  var ARRANJO = {
+    largo: {
+      nos: [[0, 0], [K, -K], [2 * K, -2 * K]],
+      cp: { c: at(30, -17), w: 10.6, off: 2.7, s: 1.9, h: 38 },
+      gente: 4,
+      fila: function (i) { return at(-14 + (i % 3) * 4.6, -14 + Math.floor(i / 3) * 5); },
+      lugar: {
+        kubectl: at(3, -10), usuarios: at(5, -21), ingress: at(10.5, -13.5), svc: at(16.9, -6.1),
+        cm: at(9, -16), secret: at(18, -14), hpa: at(-5, -6.1), pvc: at(9, -14), pv: at(26, -6)
+      }
+    },
+    estreito: {
+      nos: [at(0, 0), at(0, 15.5), at(0, 31)],
+      cp: { c: at(0.5, -26), w: 7.4, off: 1.85, s: 1.45, h: 30 },
+      gente: 3,
+      fila: function (i) { return at(-8.6, 4 + i * 4.2); },
+      lugar: {
+        kubectl: at(-5, -13), usuarios: at(10, -16.5), ingress: at(-4.5, -13), svc: at(2, -6),
+        cm: at(-5.5, -5), secret: at(8.5, -6), hpa: at(-5.5, -5), pvc: at(8.5, -6), pv: at(8.5, -17)
+      }
+    }
   };
   var OBJ = {
     cm: { c: 'yellow', ic: 'log' }, secret: { c: 'yellow', ic: 'lock' }, hpa: { c: 'violet', ic: 'gauge' }, pvc: { c: 'yellow', ic: 'link' }
@@ -209,32 +227,34 @@
     return { id: id, t: 'block', x: xy[0], y: xy[1], z: o.z || 0, s: o.s || 2.6, h: o.h || 40, c: c, lb: lb, ic: o.ic, st: o.st || '', b: o.b, anel: o.anel };
   }
 
-  function entidades(e) {
+  function entidades(e, AR) {
     var L = [], meta = {};
     function add(x, m) { L.push(x); meta[x.id] = m || {}; }
     var idxNo = {};
     (e.nos || []).forEach(function (n, i) {
       idxNo[n.id] = i;
-      add({ id: n.id, t: 'slab', x: NOS[i][0], y: NOS[i][1], w: 8.6, d: 5.2, th: 12, c: 'paper', lb: n.nome, st: n.st === 'caido' ? 'down' : n.hi ? 'hi' : '' },
+      add({ id: n.id, t: 'slab', x: AR.nos[i][0], y: AR.nos[i][1], w: 8.6, d: 5.2, th: 12, c: 'paper', lb: n.nome, st: n.st === 'caido' ? 'down' : n.hi ? 'hi' : '' },
         { tipo: 'no', cls: 'no st-' + (n.st || 'ok'), rotulo: n.nome + (n.st === 'caido' ? ', fora do ar' : '') });
     });
     if (e.cp) {
       var hi = e.cp.hi || [];
-      add({ id: 'cp', t: 'slab', x: CP[0] - 5.3, y: CP[1] - 5.3, w: 10.6, d: 10.6, th: 12, c: 'violet', lb: 'control plane', lr: 1 }, { tipo: 'painel' });
+      var CP = AR.cp.c, o2 = AR.cp.off;
+      add({ id: 'cp', t: 'slab', x: CP[0] - AR.cp.w / 2, y: CP[1] - AR.cp.w / 2, w: AR.cp.w, d: AR.cp.w, th: 12, c: 'violet', lb: 'control plane', lr: 1 }, { tipo: 'painel' });
       COMP.forEach(function (k, i) {
         var on = hi.indexOf(k[0]) >= 0;
-        add(blk(k[0], [CP[0] + CPO[i][0], CP[1] + CPO[i][1]], on ? 'violet' : 'paper', k[1], { z: 12, s: 1.9, h: 38, ic: k[2], anel: on ? 'hi' : '' }), { tipo: 'chip' });
+        var sx = i < 2 ? o2 : -o2, sy = i % 2 ? -o2 : o2;
+        add(blk(k[0], [CP[0] + sx, CP[1] + sy], on ? 'violet' : 'paper', k[1], { z: 12, s: AR.cp.s, h: AR.cp.h, ic: k[2], anel: on ? 'hi' : '' }), { tipo: 'chip' });
       });
     }
     var fila = 0;
     (e.pods || []).forEach(function (p) {
       var xy;
       if (p.no && idxNo[p.no] != null) {
-        var n = NOS[idxNo[p.no]], s = SL[p.slot % 6];
+        var n = AR.nos[idxNo[p.no]], s = SL[p.slot % 6];
         xy = [n[0] + s[0], n[1] + s[1]];
       } else {
         if (fila >= 6) return;
-        xy = at(-14 + (fila % 3) * 4.6, -14 + Math.floor(fila / 3) * 5);
+        xy = AR.fila(fila);
         fila++;
       }
       var st = p.st || 'ok', v = p.v || 1;
@@ -254,17 +274,18 @@
         rotulo: 'Pod ' + p.id + ', versão ' + v + ', ' + ({ ok: 'rodando', novo: 'subindo', pendente: 'pendente', saindo: 'saindo', erro: 'com erro', 'nao-pronto': 'fora do Service', perdido: 'sem resposta' }[st] || st)
       });
     });
-    if (e.kubectl) add(blk('kubectl', LUGAR.kubectl, 'orange', 'kubectl', { s: 2.3, h: 36, ic: 'term', b: e.kubectl.sub ? [e.kubectl.sub] : null, anel: e.kubectl.hi ? 'hi' : '' }), { tipo: 'chip' });
+    if (e.kubectl) add(blk('kubectl', AR.lugar.kubectl, 'orange', 'kubectl', { s: 2.3, h: 36, ic: 'term', b: e.kubectl.sub ? [e.kubectl.sub] : null, anel: e.kubectl.hi ? 'hi' : '' }), { tipo: 'chip' });
     if (e.usuarios) {
-      var u = LUGAR.usuarios;
-      add({ id: 'usuarios', t: 'slab', x: u[0] - 2, y: u[1] - 2, w: 4, d: 4, th: 10, c: 'paper', gente: Math.min(e.usuarios, 9), lb: 'usuários' }, { tipo: 'chip' });
+      var u = AR.lugar.usuarios;
+      var gt = AR.gente;
+      add({ id: 'usuarios', t: 'slab', x: u[0] - gt / 2, y: u[1] - gt / 2, w: gt, d: gt, th: 10, c: 'paper', gente: Math.min(e.usuarios, 9), lb: 'usuários' }, { tipo: 'chip' });
     }
-    if (e.ingress) add(blk('ingress', LUGAR.ingress, 'yellow', 'Ingress', { ic: 'globe', b: [e.ingress.sub || 'loja.com.br'], anel: e.ingress.hi ? 'hi' : '' }), { tipo: 'chip' });
-    if (e.svc) add(blk('svc', LUGAR.svc, 'orange', 'Service', { ic: 'svc', b: [e.svc.nome || 'loja'], anel: e.svc.hi ? 'hi' : '' }), { tipo: 'chip' });
+    if (e.ingress) add(blk('ingress', AR.lugar.ingress, 'yellow', 'Ingress', { ic: 'globe', b: [e.ingress.sub || 'loja.com.br'], anel: e.ingress.hi ? 'hi' : '' }), { tipo: 'chip' });
+    if (e.svc) add(blk('svc', AR.lugar.svc, 'orange', 'Service', { ic: 'svc', b: [e.svc.nome || 'loja'], anel: e.svc.hi ? 'hi' : '' }), { tipo: 'chip' });
     (e.objs || []).forEach(function (o) {
-      add(blk(o.id, LUGAR[o.id], OBJ[o.id].c, o.nome, { s: 2.3, h: 34, ic: OBJ[o.id].ic, b: o.sub ? [o.sub, o.alerta ? 'ruim' : ''] : null, anel: o.hi ? 'hi' : '' }), { tipo: 'chip' });
+      add(blk(o.id, AR.lugar[o.id], OBJ[o.id].c, o.nome, { s: 2.3, h: 34, ic: OBJ[o.id].ic, b: o.sub ? [o.sub, o.alerta ? 'ruim' : ''] : null, anel: o.hi ? 'hi' : '' }), { tipo: 'chip' });
     });
-    if (e.pv) add(blk('pv', LUGAR.pv, 'green', 'PV', { s: 2.3, h: 34, ic: 'db', b: [e.pv.sub || 'disco 10 GiB'], anel: e.pv.hi ? 'hi' : '' }), { tipo: 'chip' });
+    if (e.pv) add(blk('pv', AR.lugar.pv, 'green', 'PV', { s: 2.3, h: 34, ic: 'db', b: [e.pv.sub || 'disco 10 GiB'], anel: e.pv.hi ? 'hi' : '' }), { tipo: 'chip' });
     return { lista: L, meta: meta };
   }
 
@@ -291,7 +312,7 @@
     svg.appendChild(fundo);
     var bg = camada(), lk = camada('ligacoes'), fg = camada(), pk = camada('pacotes');
     lk.setAttribute('aria-hidden', 'true'); pk.setAttribute('aria-hidden', 'true');
-    var assinLinhas = null, vivos = new Map(), vb = null, anim = 0, primeira = true, ultimo = null, tLinhas = 0, tOrdem = 0;
+    var modo = 'largo', assinLinhas = null, vivos = new Map(), vb = null, anim = 0, primeira = true, ultimo = null, tLinhas = 0, tOrdem = 0;
     var calmo = function () { return window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches; };
 
     function aplicarVB(v) {
@@ -305,7 +326,7 @@
       lista.forEach(function (e) { var q = limites(e); b = [Math.min(b[0], q[0]), Math.min(b[1], q[1]), Math.max(b[2], q[2]), Math.max(b[3], q[3])]; });
       var pad = 14, cw = svg.clientWidth || 640, ch = svg.clientHeight || 480, A = cw / ch;
       var x = b[0] - pad, y = b[1] - pad, w = b[2] - b[0] + pad * 2, h = b[3] - b[1] + pad * 2;
-      var minW = cw < 600 ? 340 : 560;
+      var minW = cw < 560 ? 300 : 560;
       if (w < minW) { x -= (minW - w) / 2; w = minW; }
       if (w / h < A) { var nw = h * A; x -= (nw - w) / 2; w = nw; } else { var nh = w / A; y -= (nh - h) / 2; h = nh; }
       var alvo = [x, y, w, h];
@@ -321,7 +342,8 @@
     }
 
     function desenhar(estado) {
-      var r = entidades(estado || {});
+      modo = (svg.clientWidth || 640) < 560 ? 'estreito' : 'largo';
+      var r = entidades(estado || {}, ARRANJO[modo]);
       var lista = r.lista, porId = {};
       lista.forEach(function (e) { porId[e.id] = e; });
       desencavalar(lista);
@@ -497,7 +519,11 @@
     if (window.IntersectionObserver) {
       new IntersectionObserver(function (es) { PK.visivel = es[0].isIntersecting; PK.ultimo = performance.now(); }).observe(svg);
     }
-    window.addEventListener('resize', function () { if (ultimo) camera(ultimo.lista, true); });
+    window.addEventListener('resize', function () {
+      if (!ultimo) return;
+      var m = (svg.clientWidth || 640) < 560 ? 'estreito' : 'largo';
+      if (m !== modo) { assinLinhas = null; desenhar(ultimo.estado); } else camera(ultimo.lista, true);
+    });
 
     return { desenhar: desenhar, svg: svg };
   }
