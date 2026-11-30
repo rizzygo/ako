@@ -1,0 +1,40 @@
+name: links
+
+# Confere se os links externos das trilhas, lições e páginas ainda abrem.
+# Roda toda segunda de manhã e em PR que mexe em conteúdo. Link quebrado faz o job falhar,
+# e o GitHub avisa por e-mail quem cuida do repositório.
+on:
+  schedule:
+    - cron: "17 10 * * 1"
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - "trilhas/dados/**"
+      - "trilhas/materiais/**"
+      - "favos/**"
+      - "guias/**"
+      - "index.html"
+      - "scripts/links.py"
+      - ".github/workflows/links.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Conferir links
+        run: python3 scripts/links.py --tsv relatorio-links.tsv
+      - name: Relatório completo
+        if: always()
+        run: cat relatorio-links.tsv
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: relatorio-links
+          path: relatorio-links.tsv
