@@ -17,7 +17,7 @@
 
 .palco-grade{display:grid;gap:1rem;align-items:start;grid-template-columns:minmax(0,1fr)}
 .palco-grade > *{min-width:0}
-@media (min-width:860px){.palco-grade{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:1.5rem}}
+@media (min-width:860px){.palco-grade{grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:1.5rem}}
 
 .cena-ctl{display:flex;align-items:center;gap:.6rem;margin-top:.7rem}
 .cena-ctl .btn{padding:.55rem 1rem;min-width:6.5rem;justify-content:center}
@@ -81,6 +81,20 @@
 .colmeia [role="button"]{cursor:pointer;outline:none}
 .colmeia [role="button"]:hover .contorno,.colmeia [role="button"]:hover .laje-c{stroke:#1F4FD8;stroke-width:3}
 .colmeia [role="button"]:focus-visible .contorno,.colmeia [role="button"]:focus-visible .laje-c{stroke:#F5A524;stroke-width:4}
+
+/* Lupa: zoom, arrasto e tela cheia */
+.lupa{position:absolute;top:.5rem;right:.5rem;z-index:2;display:flex;background:var(--superficie);border:1px solid var(--linha);border-radius:var(--raio-pilula);box-shadow:0 2px 8px rgba(11,27,58,.12);overflow:hidden}
+.lupa button{min-width:2.5rem;height:2.5rem;padding:0 .55rem;border:0;background:transparent;color:var(--tinta);font:800 1.15rem/1 var(--f-texto);cursor:pointer}
+.lupa button + button{border-left:1px solid var(--linha)}
+.lupa .lupa-nivel{font:700 .8rem/1 var(--f-mono);min-width:3.4rem}
+.lupa button:hover:not(:disabled){background:var(--linha)}
+.lupa button:focus-visible{outline:3px solid var(--ambar);outline-offset:-3px}
+.lupa button:disabled{opacity:.35;cursor:default}
+.tela svg,.lupa{-webkit-user-select:none;user-select:none}
+.tela.ampliada svg{cursor:grab;touch-action:none}
+.tela.arrastando svg{cursor:grabbing}
+.tela:fullscreen{border-radius:0;border:0;display:flex;align-items:center;justify-content:center}
+.tela:fullscreen svg{width:100vw;height:100vh;aspect-ratio:auto}
 
 /* Laboratório */
 .lab-acoes{display:grid;grid-template-columns:repeat(auto-fit,minmax(9.5rem,1fr));gap:.5rem;margin-top:.8rem}
