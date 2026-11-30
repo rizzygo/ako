@@ -321,15 +321,14 @@
       fundo.setAttribute('x', v[0] - v[2]); fundo.setAttribute('y', v[1] - v[3]);
       fundo.setAttribute('width', v[2] * 3); fundo.setAttribute('height', v[3] * 3);
     }
-    function camera(lista, instante) {
-      var b = [1e9, 1e9, -1e9, -1e9];
-      lista.forEach(function (e) { var q = limites(e); b = [Math.min(b[0], q[0]), Math.min(b[1], q[1]), Math.max(b[2], q[2]), Math.max(b[3], q[3])]; });
-      var pad = 14, cw = svg.clientWidth || 640, ch = svg.clientHeight || 480, A = cw / ch;
-      var x = b[0] - pad, y = b[1] - pad, w = b[2] - b[0] + pad * 2, h = b[3] - b[1] + pad * 2;
-      var minW = cw < 560 ? 300 : 560;
-      if (w < minW) { x -= (minW - w) / 2; w = minW; }
-      if (w / h < A) { var nw = h * A; x -= (nw - w) / 2; w = nw; } else { var nh = w / A; y -= (nh - h) / 2; h = nh; }
-      var alvo = [x, y, w, h];
+    // Câmera: enquadra a cena (base) e aplica a lupa (zoom) e o arrasto (ox, oy).
+    var base = null, zoom = 1, ox = 0, oy = 0, NIVEIS = [1, 1.5, 2, 3];
+    function comZoom() {
+      var w = base[2] / zoom, h = base[3] / zoom, mx = (base[2] - w) / 2, my = (base[3] - h) / 2;
+      ox = Math.max(-mx, Math.min(mx, ox)); oy = Math.max(-my, Math.min(my, oy));
+      return [base[0] + mx + ox, base[1] + my + oy, w, h];
+    }
+    function ir(alvo, instante) {
       cancelAnimationFrame(anim);
       if (!vb || instante || calmo()) { aplicarVB(alvo); return; }
       var ini = vb.slice(), t0 = performance.now(), D = 850;
@@ -340,6 +339,73 @@
         if (k < 1) anim = requestAnimationFrame(passo2);
       });
     }
+    function camera(lista, instante) {
+      var b = [1e9, 1e9, -1e9, -1e9];
+      lista.forEach(function (e) { var q = limites(e); b = [Math.min(b[0], q[0]), Math.min(b[1], q[1]), Math.max(b[2], q[2]), Math.max(b[3], q[3])]; });
+      var pad = 14, cw = svg.clientWidth || 640, ch = svg.clientHeight || 480, A = cw / ch;
+      var x = b[0] - pad, y = b[1] - pad, w = b[2] - b[0] + pad * 2, h = b[3] - b[1] + pad * 2;
+      var minW = cw < 560 ? 300 : 560;
+      if (w < minW) { x -= (minW - w) / 2; w = minW; }
+      var topo = 46 * Math.max(w / cw, h / ch); y -= topo; h += topo; // espaço da lupa
+      if (w / h < A) { var nw = h * A; x -= (nw - w) / 2; w = nw; } else { var nh = w / A; y -= (nh - h) / 2; h = nh; }
+      base = [x, y, w, h];
+      ir(comZoom(), instante);
+    }
+
+    // Lupa: botões de mais e menos, arrastar para mover e tela cheia.
+    var tela = svg.parentNode, ctl = document.createElement('div');
+    ctl.className = 'lupa';
+    ctl.setAttribute('role', 'group');
+    ctl.setAttribute('aria-label', 'Zoom do desenho');
+    ctl.innerHTML = '<button type="button" data-z="-" aria-label="Diminuir o zoom">−</button>' +
+      '<button type="button" data-z="0" class="lupa-nivel" aria-label="Voltar ao tamanho normal">100%</button>' +
+      '<button type="button" data-z="+" aria-label="Aumentar o zoom">+</button>' +
+      (tela.requestFullscreen ? '<button type="button" data-z="tela" aria-label="Abrir em tela cheia" aria-pressed="false">⛶</button>' : '');
+    tela.appendChild(ctl);
+    var bMenos = ctl.querySelector('[data-z="-"]'), bMais = ctl.querySelector('[data-z="+"]'), bNivel = ctl.querySelector('.lupa-nivel'), bTela = ctl.querySelector('[data-z="tela"]');
+    function marcar() {
+      bNivel.textContent = Math.round(zoom * 100) + '%';
+      bMenos.disabled = zoom <= NIVEIS[0];
+      bMais.disabled = zoom >= NIVEIS[NIVEIS.length - 1];
+      tela.classList.toggle('ampliada', zoom > 1);
+    }
+    function mudarZoom(z) {
+      if (!base) return;
+      if (z === 1) { ox = 0; oy = 0; }
+      else { var r = z / zoom; ox *= r; oy *= r; }
+      zoom = z; marcar(); ir(comZoom(), false);
+    }
+    ctl.addEventListener('click', function (ev) {
+      var b = ev.target.closest('button'); if (!b) return;
+      var i = NIVEIS.indexOf(zoom), q = b.getAttribute('data-z');
+      if (q === '+') mudarZoom(NIVEIS[Math.min(NIVEIS.length - 1, i + 1)]);
+      else if (q === '-') mudarZoom(NIVEIS[Math.max(0, i - 1)]);
+      else if (q === '0') mudarZoom(1);
+      else if (q === 'tela') { if (document.fullscreenElement === tela) document.exitFullscreen(); else tela.requestFullscreen().catch(function () {}); }
+    });
+    document.addEventListener('fullscreenchange', function () {
+      var cheia = document.fullscreenElement === tela;
+      if (bTela) { bTela.setAttribute('aria-pressed', cheia ? 'true' : 'false'); bTela.setAttribute('aria-label', cheia ? 'Sair da tela cheia' : 'Abrir em tela cheia'); }
+    });
+    var arr = null, arrastou = false;
+    svg.addEventListener('pointerdown', function (ev) {
+      if (zoom <= 1 || ev.button !== 0) return;
+      arr = { x: ev.clientX, y: ev.clientY, ox: ox, oy: oy, id: ev.pointerId }; arrastou = false;
+    });
+    svg.addEventListener('pointermove', function (ev) {
+      if (!arr || ev.pointerId !== arr.id) return;
+      var dx = ev.clientX - arr.x, dy = ev.clientY - arr.y;
+      if (!arrastou && Math.abs(dx) + Math.abs(dy) < 5) return;
+      if (!arrastou) { arrastou = true; svg.setPointerCapture(ev.pointerId); tela.classList.add('arrastando'); }
+      var k = vb[2] / (svg.clientWidth || 1);
+      ox = arr.ox - dx * k; oy = arr.oy - dy * k;
+      cancelAnimationFrame(anim); aplicarVB(comZoom());
+    });
+    function soltar() { arr = null; tela.classList.remove('arrastando'); }
+    svg.addEventListener('pointerup', soltar);
+    svg.addEventListener('pointercancel', soltar);
+    svg.addEventListener('click', function (ev) { if (arrastou) { ev.stopPropagation(); ev.preventDefault(); arrastou = false; } }, true);
+    marcar();
 
     function desenhar(estado) {
       modo = (svg.clientWidth || 640) < 560 ? 'estreito' : 'largo';
