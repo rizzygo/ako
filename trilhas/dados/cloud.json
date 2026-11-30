@@ -1444,6 +1444,15 @@
      "verificado_em": "2026-11-20"
     },
     {
+     "titulo": "Kubernetes na colmeia",
+     "fonte": "Ako",
+     "url": "./materiais/kubernetes-na-colmeia.html",
+     "tipo": "lição",
+     "idioma": "pt-BR",
+     "gratuito": "sim",
+     "nota": "Para quando o Kubernetes entrar na conversa: lição visual do Ako com o cluster por dentro, em cenas animadas e um laboratório."
+    },
+    {
      "titulo": "Introduction to Kubernetes (LFS158)",
      "fonte": "Linux Foundation",
      "url": "https://training.linuxfoundation.org/training/introduction-to-kubernetes/",

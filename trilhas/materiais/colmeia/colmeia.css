@@ -1,0 +1,114 @@
+/* Kubernetes na colmeia. O palco é sempre azul-noite, nos dois temas: a colmeia acesa no escuro.
+   Cores da marca: azul #1F4FD8 (Pods v1), âmbar #F5A524 (Pods v2 e destaques), noite #0B1B3A. */
+.palco{width:min(68rem,calc(100vw - 32px));margin:1.5rem 0 0 calc(50% - min(34rem,50vw - 16px))}
+.palco-cab{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:.3rem 1rem;margin-bottom:.8rem}
+.palco-cab h2{margin:0}
+.palco-cab p{color:var(--suave);margin:0}
+
+/* Lista de cenas: uma faixa que rola de lado, sem vazar a página. */
+.cenas{list-style:none;margin:0 0 1rem;padding:0 0 .4rem;display:flex;gap:.5rem;overflow-x:auto;scrollbar-width:thin;scroll-behavior:smooth}
+.cenas li{flex:0 0 auto;margin:0}
+.licao .cenas li + li{margin-top:0}
+.cenas button{display:flex;align-items:center;gap:.45rem;font:700 .92rem/1.2 var(--f-texto);color:var(--tinta);background:var(--superficie);border:1px solid var(--linha);border-radius:var(--raio-pilula);padding:.45rem .85rem .45rem .45rem;cursor:pointer;white-space:nowrap}
+.cenas button:hover{border-color:var(--azul)}
+.cena-num{display:inline-grid;place-items:center;width:1.6rem;height:1.6rem;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%);background:var(--linha);color:var(--tinta);font:800 .8rem/1 var(--f-titulo)}
+.cenas button.vista .cena-num{background:var(--ambar-claro)}
+.cenas button[aria-current]{background:var(--marca-noite);border-color:var(--marca-noite);color:#F5F7FB}
+.cenas button[aria-current] .cena-num{background:#F5A524;color:#0B1B3A}
+
+.palco-grade{display:grid;gap:1rem;align-items:start}
+@media (min-width:860px){.palco-grade{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:1.5rem}}
+.tela{background:#0B1B3A;border-radius:var(--raio);padding:.5rem;box-shadow:var(--sombra-2);position:relative}
+.tela svg{display:block;width:100%;height:auto;max-height:78vh}
+
+.cena-ctl{display:flex;align-items:center;gap:.6rem;margin-top:.7rem}
+.cena-ctl .btn{padding:.55rem 1rem;min-width:6.5rem;justify-content:center}
+.cena-ctl .btn:disabled{opacity:.4;cursor:default}
+.cena-pontos{flex:1;display:flex;justify-content:center;gap:.35rem}
+.cena-pontos i{width:.6rem;height:.6rem;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%);background:var(--linha)}
+.cena-pontos i.foi{background:var(--azul)}
+.cena-pontos i.agora{background:var(--ambar);transform:scale(1.35)}
+.cena-painel h3{font-size:1.35rem;margin:0}
+.cena-cont{color:var(--suave);font-size:.9rem;margin-top:.15rem}
+.cena-texto{font-size:1.12rem;line-height:1.55;margin-top:.7rem;min-height:5.2em}
+.cena-cod{margin-top:.8rem}
+.cena-cod pre{margin:0;font-family:var(--f-mono);font-size:.84rem;line-height:1.5;background:#0B1B3A;color:#E8ECF6;border-radius:var(--raio-p);padding:.8rem 1rem;white-space:pre-wrap;word-break:break-word}
+.legenda{list-style:none;padding:0;margin:1rem 0 0;display:flex;flex-wrap:wrap;gap:.4rem 1rem;font-size:.9rem;color:var(--suave)}
+.licao .legenda li + li{margin-top:0}
+.legenda li{display:flex;align-items:center;gap:.35rem}
+.legenda i{display:inline-block;width:1rem;height:1.1rem;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
+.lg-v1{background:#1F4FD8}.lg-v2{background:#F5A524}.lg-pend{background:#5D7AB5}.lg-erro{background:#E5484D}
+
+/* Desenho do SVG */
+.colmeia text{font-family:var(--f-texto);text-anchor:middle;pointer-events:none}
+.colmeia .fundo polygon{fill:none;stroke:#132A55;stroke-width:1}
+.colmeia .peca{transition:transform .6s cubic-bezier(.3,.7,.2,1),opacity .45s ease}
+.colmeia .peca polygon,.colmeia .peca rect{transition:fill .35s,stroke .35s,opacity .35s}
+
+.colmeia .no polygon{fill:#12284F;stroke:#2F4E8C;stroke-width:2}
+.colmeia .no .n-nome{fill:#F5F7FB;font:700 15px var(--f-titulo)}
+.colmeia .no .n-sub{fill:#8EA3CC;font-size:12px}
+.colmeia .no.hi polygon{stroke:#F5A524;stroke-width:3}
+.colmeia .no.st-caido polygon{fill:#2A1626;stroke:#E5484D;stroke-dasharray:8 6}
+.colmeia .no.st-caido .n-sub{fill:#FF8A8A;font-weight:700}
+
+.colmeia .pod polygon{fill:#1F4FD8;stroke:#7EA2FF;stroke-width:1.5}
+.colmeia .pod text{fill:#FFFFFF;font:700 13px var(--f-titulo)}
+.colmeia .pod.v2 polygon{fill:#F5A524;stroke:#FFD488}
+.colmeia .pod.v2 text{fill:#0B1B3A}
+.colmeia .pod.st-pendente polygon{fill:#1A2F5A;stroke:#8EA3CC;stroke-dasharray:4 3}
+.colmeia .pod.st-pendente text{fill:#C9D2E4}
+.colmeia .pod.st-novo polygon{stroke:#F5F7FB;stroke-width:2.5;stroke-dasharray:5 3}
+.colmeia .pod.st-erro polygon,.colmeia .pod.st-perdido polygon{fill:#E5484D;stroke:#FFB4B6}
+.colmeia .pod.st-perdido polygon{fill:#5A2433}
+.colmeia .pod.st-nao-pronto polygon{fill:#24417F;stroke:#F5A524;stroke-dasharray:3 3}
+.colmeia .pod.st-saindo{opacity:.3}
+.colmeia .pod.hi polygon{stroke:#F5A524;stroke-width:3.5;stroke-dasharray:none}
+.colmeia .fila-rot text{fill:#8EA3CC;font-size:12px;font-weight:700}
+
+.colmeia .cp rect{fill:#0F2246;stroke:#2F4E8C;stroke-width:1.5}
+.colmeia .cp-tit{fill:#8EA3CC;font:700 13px var(--f-titulo);text-anchor:start}
+.colmeia .chip rect{fill:#18305E;stroke:#3A5A99;stroke-width:1.5}
+.colmeia .chip .c-rot{fill:#F5F7FB;font:700 15px var(--f-titulo)}
+.colmeia .chip .c-sub{fill:#AFC0E0;font-size:12.5px}
+.colmeia .chip.comp .c-rot{font-size:14px}
+.colmeia .chip.voce rect{fill:#0B1B3A;stroke:#7EA2FF;stroke-dasharray:4 3}
+.colmeia .chip.rede rect{fill:#173A7A}
+.colmeia .chip.svc rect{fill:#1F4FD8;stroke:#7EA2FF}
+.colmeia .chip.obj rect{fill:#2B2A4A;stroke:#7D73C9}
+.colmeia .chip.disco rect{fill:#1C3A3A;stroke:#4CC3A6}
+.colmeia .chip.gente.muitos rect{stroke:#F5A524}
+.colmeia .chip.hi rect{stroke:#F5A524;stroke-width:3}
+.colmeia .chip.alerta rect{fill:#4A2A12}
+.colmeia .chip.alerta .c-sub{fill:#FFD488;font-weight:700}
+
+.colmeia .seta{stroke:#7EA2FF;stroke-width:2;opacity:.9}
+.colmeia .seta.fraca{stroke-dasharray:3 5;opacity:.7}
+.colmeia .seta.fluxo{stroke:#F5A524;stroke-dasharray:7 7;animation:fluxo .9s linear infinite}
+.colmeia .ponta{fill:#7EA2FF}
+@keyframes fluxo{to{stroke-dashoffset:-14}}
+
+.colmeia [role="button"]{cursor:pointer;outline:none}
+.colmeia [role="button"]:hover polygon{stroke:#F5F7FB;stroke-width:3}
+.colmeia [role="button"]:focus-visible polygon{stroke:#F5A524;stroke-width:4;stroke-dasharray:none}
+
+/* Laboratório */
+.lab-acoes{display:grid;grid-template-columns:repeat(auto-fit,minmax(9.5rem,1fr));gap:.5rem;margin-top:.8rem}
+.lab-acoes .btn{padding:.5rem .7rem;justify-content:center;text-align:center}
+.lab-placar{list-style:none;padding:0;margin:0 0 .8rem;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.5rem}
+.licao .lab-placar li + li{margin-top:0}
+.lab-placar li{background:var(--superficie);border:1px solid var(--linha);border-radius:var(--raio-p);padding:.5rem .7rem;font-size:.88rem;color:var(--suave)}
+.lab-placar b{display:block;font:800 1.25rem/1.2 var(--f-titulo);color:var(--tinta)}
+.lab-log{list-style:none;margin:0;padding:.7rem .9rem;height:15rem;overflow-y:auto;background:#0B1B3A;color:#C9D2E4;border-radius:var(--raio-p);font:.82rem/1.5 var(--f-mono)}
+.licao .lab-log li + li{margin-top:.1rem}
+.lab-log li.cmd{color:#7EA2FF;margin-top:.5rem}
+.lab-log li.bom{color:#4CC38A}
+.lab-log li.ruim{color:#FF8A8A}
+.lab-log li.info{color:#F5A524}
+.lab-dica{color:var(--suave);font-size:.95rem;margin-top:.6rem}
+
+@media (prefers-reduced-motion:reduce){
+  .colmeia .peca,.colmeia .peca polygon,.colmeia .peca rect{transition:none}
+  .colmeia .seta.fluxo{animation:none}
+  .cenas{scroll-behavior:auto}
+}
