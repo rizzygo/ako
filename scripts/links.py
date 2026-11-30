@@ -17,6 +17,7 @@ import html
 import re
 import subprocess
 import sys
+import time
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -84,7 +85,16 @@ def conferir_youtube(url):
         return url, "morto", "", "", type(e).__name__
 
 
-def conferir(url):
+def conferir(url, tentativa=1):
+    """Abre o link. Erro 5xx ou queda de conexão ganham uma segunda chance, porque costumam passar."""
+    resultado = _conferir(url)
+    if tentativa == 1 and (resultado[1] == "morto" or resultado[2].startswith("5")):
+        time.sleep(8)
+        return conferir(url, 2)
+    return resultado
+
+
+def _conferir(url):
     try:
         status, final, corpo = abrir(url)
     except urllib.error.HTTPError as e:
