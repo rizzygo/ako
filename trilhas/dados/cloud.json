@@ -6,7 +6,7 @@
  "cor": "#0E7490",
  "inicio": {
   "titulo": "AWS e Google Cloud, lado a lado.",
-  "lead": "AWS e Google Cloud usam as mesmas ideias com nomes diferentes. Aqui você aprende cada conceito uma vez e faz a prática nas duas. A primeira lição protege a conta contra susto. A última põe um projeto seu no ar. Lições próprias em português e materiais gratuitos das próprias nuvens, em inglês.",
+  "lead": "AWS e Google Cloud usam as mesmas ideias com nomes diferentes. Aqui você aprende cada conceito uma vez e faz a prática nas duas. A primeira lição protege a conta contra susto. A última põe um projeto seu no ar. Lições próprias em português e materiais gratuitos das próprias nuvens, quase todos com versão oficial em português.",
   "mini_mapa": [
    "Entender",
    "O essencial",
@@ -258,32 +258,32 @@
     {
      "titulo": "Shared Responsibility Model",
      "fonte": "AWS",
-     "url": "https://aws.amazon.com/compliance/shared-responsibility-model/",
+     "url": "https://aws.amazon.com/pt/compliance/shared-responsibility-model/",
      "tipo": "artigo",
-     "idioma": "en",
+     "idioma": "pt-BR",
      "gratuito": "sim",
      "nota": "O que a AWS protege e o que fica com você, com exemplos por tipo de serviço.",
-     "verificado_em": "2026-11-20"
+     "verificado_em": "2026-11-30"
     },
     {
      "titulo": "Shared responsibilities and shared fate on Google Cloud",
      "fonte": "Google Cloud",
-     "url": "https://docs.cloud.google.com/architecture/framework/security/shared-responsibility-shared-fate",
+     "url": "https://docs.cloud.google.com/architecture/framework/security/shared-responsibility-shared-fate?hl=pt-br",
      "tipo": "artigo",
-     "idioma": "en",
+     "idioma": "pt-BR",
      "gratuito": "sim",
      "nota": "A versão do Google para a responsabilidade compartilhada, com a ideia de \"destino compartilhado\".",
-     "verificado_em": "2026-11-20"
+     "verificado_em": "2026-11-30"
     },
     {
      "titulo": "AWS Educate",
      "fonte": "AWS",
-     "url": "https://aws.amazon.com/education/awseducate/",
+     "url": "https://aws.amazon.com/pt/education/awseducate/",
      "tipo": "curso",
      "idioma": "en",
      "gratuito": "sim, sem cartão de crédito",
      "nota": "Cursos e labs da AWS de graça, só com e-mail, a partir de 13 anos. Os labs rodam num ambiente da própria AWS, sem conta sua e sem risco de cobrança.",
-     "verificado_em": "2026-11-20"
+     "verificado_em": "2026-11-30"
     },
     {
      "titulo": "AWS Builder Center: Learn",
@@ -298,12 +298,12 @@
     {
      "titulo": "AWS Cloud Quest",
      "fonte": "AWS",
-     "url": "https://aws.amazon.com/training/digital/immersive-learning/",
+     "url": "https://aws.amazon.com/pt/training/digital/immersive-learning/",
      "tipo": "curso",
      "idioma": "en",
      "gratuito": "sim, acesso limitado na conta gratuita",
      "nota": "Jogo de aprendizagem da AWS: você resolve problemas de uma cidade montando soluções em labs de verdade. A conta gratuita tem acesso limitado. O acesso completo é pela assinatura do Skill Builder, que não é necessária.",
-     "verificado_em": "2026-11-20"
+     "verificado_em": "2026-11-30"
     },
     {
      "titulo": "Google Skills",
@@ -419,52 +419,52 @@
     {
      "titulo": "AWS Free Tier",
      "fonte": "AWS",
-     "url": "https://aws.amazon.com/free/",
+     "url": "https://aws.amazon.com/pt/free/",
      "tipo": "documentação",
-     "idioma": "en",
+     "idioma": "pt-BR",
      "gratuito": "sim",
      "nota": "Conta nova recebe US$ 100 de crédito e pode ganhar mais US$ 100 em atividades. O plano gratuito fecha sozinho em 6 meses ou quando o crédito acaba, e não cobra se você não mudar para o plano pago.",
-     "verificado_em": "2026-11-20"
+     "verificado_em": "2026-11-30"
     },
     {
      "titulo": "Google Cloud Free Program",
      "fonte": "Google Cloud",
-     "url": "https://cloud.google.com/free",
+     "url": "https://cloud.google.com/free?hl=pt-br",
      "tipo": "documentação",
-     "idioma": "en",
+     "idioma": "pt-BR",
      "gratuito": "sim",
      "nota": "Conta nova recebe US$ 300 de crédito. Alguns produtos têm uma faixa sempre gratuita, como 1 instância e2-micro por mês e 2 milhões de requisições por mês no Cloud Run.",
-     "verificado_em": "2026-11-20"
+     "verificado_em": "2026-11-30"
     },
     {
      "titulo": "Managing your costs with AWS Budgets",
      "fonte": "AWS",
-     "url": "https://docs.aws.amazon.com/cost-management/latest/userguide/budgets-managing-costs.html",
+     "url": "https://docs.aws.amazon.com/pt_br/cost-management/latest/userguide/budgets-managing-costs.html",
      "tipo": "documentação",
-     "idioma": "en",
+     "idioma": "pt-BR",
      "gratuito": "sim",
-     "nota": "Como criar um budget e receber e-mail quando o gasto passar do limite.",
-     "verificado_em": "2026-11-20"
+     "nota": "Como criar um budget e receber e-mail quando o gasto passar do limite. Em português por tradução automática da própria AWS.",
+     "verificado_em": "2026-11-30"
     },
     {
      "titulo": "Create, edit, or delete budgets and budget alerts",
      "fonte": "Google Cloud",
-     "url": "https://docs.cloud.google.com/billing/docs/how-to/budgets",
+     "url": "https://docs.cloud.google.com/billing/docs/how-to/budgets?hl=pt-br",
      "tipo": "documentação",
-     "idioma": "en",
+     "idioma": "pt-BR",
      "gratuito": "sim",
      "nota": "Como criar um orçamento com alertas no Google Cloud. O alerta avisa, mas não bloqueia o gasto.",
-     "verificado_em": "2026-11-20"
+     "verificado_em": "2026-11-30"
     },
     {
      "titulo": "AWS Educate",
      "fonte": "AWS",
-     "url": "https://aws.amazon.com/education/awseducate/",
+     "url": "https://aws.amazon.com/pt/education/awseducate/",
      "tipo": "curso",
      "idioma": "en",
      "gratuito": "sim, sem cartão de crédito",
      "nota": "Cursos e labs da AWS de graça, só com e-mail, a partir de 13 anos. Os labs rodam num ambiente da própria AWS, sem conta sua e sem risco de cobrança.",
-     "verificado_em": "2026-11-20"
+     "verificado_em": "2026-11-30"
     }
    ]
   },
@@ -570,32 +570,32 @@
     {
      "titulo": "What is IAM?",
      "fonte": "AWS",
-     "url": "https://docs.aws.amazon.com/IAM/latest/UserGuide/introduction.html",
+     "url": "https://docs.aws.amazon.com/pt_br/IAM/latest/UserGuide/introduction.html",
      "tipo": "documentação",
-     "idioma": "en",
+     "idioma": "pt-BR",
      "gratuito": "sim",
      "nota": "Usuários, grupos, roles e políticas na AWS, com o caminho para cada tarefa.",
-     "verificado_em": "2026-11-20"
+     "verificado_em": "2026-11-30"
     },
     {
      "titulo": "IAM overview",
      "fonte": "Google Cloud",
-     "url": "https://docs.cloud.google.com/iam/docs/overview",
+     "url": "https://docs.cloud.google.com/iam/docs/overview?hl=pt-br",
      "tipo": "documentação",
-     "idioma": "en",
+     "idioma": "pt-BR",
      "gratuito": "sim",
      "nota": "Principal, role e policy no Google Cloud, e como a permissão herda de organização para projeto.",
-     "verificado_em": "2026-11-20"
+     "verificado_em": "2026-11-30"
     },
     {
      "titulo": "AWS Educate",
      "fonte": "AWS",
-     "url": "https://aws.amazon.com/education/awseducate/",
+     "url": "https://aws.amazon.com/pt/education/awseducate/",
      "tipo": "curso",
      "idioma": "en",
      "gratuito": "sim, sem cartão de crédito",
      "nota": "Cursos e labs da AWS de graça, só com e-mail, a partir de 13 anos. Os labs rodam num ambiente da própria AWS, sem conta sua e sem risco de cobrança.",
-     "verificado_em": "2026-11-20"
+     "verificado_em": "2026-11-30"
     }
    ]
   },
@@ -701,32 +701,32 @@
     {
      "titulo": "What is Amazon VPC?",
      "fonte": "AWS",
-     "url": "https://docs.aws.amazon.com/vpc/latest/userguide/what-is-amazon-vpc.html",
+     "url": "https://docs.aws.amazon.com/pt_br/vpc/latest/userguide/what-is-amazon-vpc.html",
      "tipo": "documentação",
-     "idioma": "en",
+     "idioma": "pt-BR",
      "gratuito": "sim",
      "nota": "VPC, subnets, route tables, internet gateway e security groups na AWS.",
-     "verificado_em": "2026-11-20"
+     "verificado_em": "2026-11-30"
     },
     {
      "titulo": "VPC networks overview",
      "fonte": "Google Cloud",
-     "url": "https://docs.cloud.google.com/vpc/docs/overview",
+     "url": "https://docs.cloud.google.com/vpc/docs/overview?hl=pt-br",
      "tipo": "documentação",
-     "idioma": "en",
+     "idioma": "pt-BR",
      "gratuito": "sim",
      "nota": "Rede VPC global, subnets por região e firewall rules no Google Cloud.",
-     "verificado_em": "2026-11-20"
+     "verificado_em": "2026-11-30"
     },
     {
      "titulo": "AWS Educate",
      "fonte": "AWS",
-     "url": "https://aws.amazon.com/education/awseducate/",
+     "url": "https://aws.amazon.com/pt/education/awseducate/",
      "tipo": "curso",
      "idioma": "en",
      "gratuito": "sim, sem cartão de crédito",
      "nota": "Cursos e labs da AWS de graça, só com e-mail, a partir de 13 anos. Os labs rodam num ambiente da própria AWS, sem conta sua e sem risco de cobrança.",
-     "verificado_em": "2026-11-20"
+     "verificado_em": "2026-11-30"
     }
    ]
   },
@@ -832,12 +832,12 @@
     {
      "titulo": "Get started with Amazon EC2",
      "fonte": "AWS",
-     "url": "https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/EC2_GetStarted.html",
+     "url": "https://docs.aws.amazon.com/pt_br/AWSEC2/latest/UserGuide/EC2_GetStarted.html",
      "tipo": "tutorial",
-     "idioma": "en",
+     "idioma": "pt-BR",
      "gratuito": "sim",
      "nota": "Tutorial oficial para subir, acessar e encerrar a primeira instância EC2.",
-     "verificado_em": "2026-11-20"
+     "verificado_em": "2026-11-30"
     },
     {
      "titulo": "Create a Linux VM instance in Compute Engine",
@@ -852,22 +852,22 @@
     {
      "titulo": "Google Cloud Free Program",
      "fonte": "Google Cloud",
-     "url": "https://cloud.google.com/free",
+     "url": "https://cloud.google.com/free?hl=pt-br",
      "tipo": "documentação",
-     "idioma": "en",
+     "idioma": "pt-BR",
      "gratuito": "sim",
      "nota": "Conta nova recebe US$ 300 de crédito. Alguns produtos têm uma faixa sempre gratuita, como 1 instância e2-micro por mês e 2 milhões de requisições por mês no Cloud Run.",
-     "verificado_em": "2026-11-20"
+     "verificado_em": "2026-11-30"
     },
     {
      "titulo": "AWS Educate",
      "fonte": "AWS",
-     "url": "https://aws.amazon.com/education/awseducate/",
+     "url": "https://aws.amazon.com/pt/education/awseducate/",
      "tipo": "curso",
      "idioma": "en",
      "gratuito": "sim, sem cartão de crédito",
      "nota": "Cursos e labs da AWS de graça, só com e-mail, a partir de 13 anos. Os labs rodam num ambiente da própria AWS, sem conta sua e sem risco de cobrança.",
-     "verificado_em": "2026-11-20"
+     "verificado_em": "2026-11-30"
     }
    ]
   },
@@ -973,32 +973,32 @@
     {
      "titulo": "Hosting a static website using Amazon S3",
      "fonte": "AWS",
-     "url": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/WebsiteHosting.html",
+     "url": "https://docs.aws.amazon.com/pt_br/AmazonS3/latest/userguide/WebsiteHosting.html",
      "tipo": "tutorial",
-     "idioma": "en",
+     "idioma": "pt-BR",
      "gratuito": "sim",
      "nota": "Como publicar um site estático num bucket S3.",
-     "verificado_em": "2026-11-20"
+     "verificado_em": "2026-11-30"
     },
     {
      "titulo": "Host a static website",
      "fonte": "Google Cloud",
-     "url": "https://docs.cloud.google.com/storage/docs/hosting-static-website",
+     "url": "https://docs.cloud.google.com/storage/docs/hosting-static-website?hl=pt-br",
      "tipo": "tutorial",
-     "idioma": "en",
+     "idioma": "pt-BR",
      "gratuito": "sim",
      "nota": "Como publicar um site estático num bucket do Cloud Storage. Para HTTPS com domínio próprio, o guia usa um load balancer, que é pago. No estudo, o endereço do próprio bucket basta.",
-     "verificado_em": "2026-11-20"
+     "verificado_em": "2026-11-30"
     },
     {
      "titulo": "AWS Educate",
      "fonte": "AWS",
-     "url": "https://aws.amazon.com/education/awseducate/",
+     "url": "https://aws.amazon.com/pt/education/awseducate/",
      "tipo": "curso",
      "idioma": "en",
      "gratuito": "sim, sem cartão de crédito",
      "nota": "Cursos e labs da AWS de graça, só com e-mail, a partir de 13 anos. Os labs rodam num ambiente da própria AWS, sem conta sua e sem risco de cobrança.",
-     "verificado_em": "2026-11-20"
+     "verificado_em": "2026-11-30"
     }
    ]
   },
@@ -1104,52 +1104,52 @@
     {
      "titulo": "Getting started with DynamoDB",
      "fonte": "AWS",
-     "url": "https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/GettingStartedDynamoDB.html",
+     "url": "https://docs.aws.amazon.com/pt_br/amazondynamodb/latest/developerguide/GettingStartedDynamoDB.html",
      "tipo": "tutorial",
-     "idioma": "en",
+     "idioma": "pt-BR",
      "gratuito": "sim",
      "nota": "Criar uma tabela, gravar e consultar itens no DynamoDB.",
-     "verificado_em": "2026-11-20"
+     "verificado_em": "2026-11-30"
     },
     {
      "titulo": "Create a Firestore database by using a server client library",
      "fonte": "Google Cloud",
-     "url": "https://docs.cloud.google.com/firestore/native/docs/create-database-server-client-library",
+     "url": "https://docs.cloud.google.com/firestore/native/docs/create-database-server-client-library?hl=pt-br",
      "tipo": "tutorial",
-     "idioma": "en",
+     "idioma": "pt-BR",
      "gratuito": "sim",
      "nota": "Criar um banco Firestore e gravar os primeiros documentos com código.",
-     "verificado_em": "2026-11-20"
+     "verificado_em": "2026-11-30"
     },
     {
      "titulo": "Setting up DynamoDB local",
      "fonte": "AWS",
-     "url": "https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/DynamoDBLocal.html",
+     "url": "https://docs.aws.amazon.com/pt_br/amazondynamodb/latest/developerguide/DynamoDBLocal.html",
      "tipo": "ferramenta",
-     "idioma": "en",
+     "idioma": "pt-BR",
      "gratuito": "sim",
      "nota": "Versão do DynamoDB para rodar no seu computador, em Java ou em imagem Docker, feita pela própria AWS.",
-     "verificado_em": "2026-11-20"
+     "verificado_em": "2026-11-30"
     },
     {
      "titulo": "Use Firestore emulator locally",
      "fonte": "Google Cloud",
-     "url": "https://docs.cloud.google.com/firestore/native/docs/emulator",
+     "url": "https://docs.cloud.google.com/firestore/native/docs/emulator?hl=pt-br",
      "tipo": "ferramenta",
-     "idioma": "en",
+     "idioma": "pt-BR",
      "gratuito": "sim",
      "nota": "Firestore rodando na memória do seu computador, para testar o código sem conta. Os dados somem quando o emulador para.",
-     "verificado_em": "2026-11-20"
+     "verificado_em": "2026-11-30"
     },
     {
      "titulo": "AWS Educate",
      "fonte": "AWS",
-     "url": "https://aws.amazon.com/education/awseducate/",
+     "url": "https://aws.amazon.com/pt/education/awseducate/",
      "tipo": "curso",
      "idioma": "en",
      "gratuito": "sim, sem cartão de crédito",
      "nota": "Cursos e labs da AWS de graça, só com e-mail, a partir de 13 anos. Os labs rodam num ambiente da própria AWS, sem conta sua e sem risco de cobrança.",
-     "verificado_em": "2026-11-20"
+     "verificado_em": "2026-11-30"
     }
    ]
   },
@@ -1255,32 +1255,32 @@
     {
      "titulo": "Getting started with Lambda",
      "fonte": "AWS",
-     "url": "https://docs.aws.amazon.com/lambda/latest/dg/getting-started.html",
+     "url": "https://docs.aws.amazon.com/pt_br/lambda/latest/dg/getting-started.html",
      "tipo": "tutorial",
-     "idioma": "en",
+     "idioma": "pt-BR",
      "gratuito": "sim",
      "nota": "Criar a primeira função Lambda pelo console, testar e ver os logs.",
-     "verificado_em": "2026-11-20"
+     "verificado_em": "2026-11-30"
     },
     {
      "titulo": "Cloud Run quickstarts",
      "fonte": "Google Cloud",
-     "url": "https://docs.cloud.google.com/run/docs/quickstarts",
+     "url": "https://docs.cloud.google.com/run/docs/quickstarts?hl=pt-br",
      "tipo": "tutorial",
-     "idioma": "en",
+     "idioma": "pt-BR",
      "gratuito": "sim",
      "nota": "Os quickstarts oficiais do Cloud Run: publicar um serviço a partir do código ou de uma imagem, e funções.",
-     "verificado_em": "2026-11-20"
+     "verificado_em": "2026-11-30"
     },
     {
      "titulo": "Introduction to testing with sam local invoke",
      "fonte": "AWS",
-     "url": "https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/using-sam-cli-local-invoke.html",
+     "url": "https://docs.aws.amazon.com/pt_br/serverless-application-model/latest/developerguide/using-sam-cli-local-invoke.html",
      "tipo": "ferramenta",
-     "idioma": "en",
+     "idioma": "pt-BR",
      "gratuito": "sim",
-     "nota": "Com a AWS SAM CLI, a sua função Lambda roda num contêiner Docker no seu computador.",
-     "verificado_em": "2026-11-20"
+     "nota": "Com a AWS SAM CLI, a sua função Lambda roda num contêiner Docker no seu computador. Em português por tradução automática da própria AWS.",
+     "verificado_em": "2026-11-30"
     },
     {
      "titulo": "AWS Workshops",
@@ -1416,22 +1416,22 @@
     {
      "titulo": "Cloud Run quickstarts",
      "fonte": "Google Cloud",
-     "url": "https://docs.cloud.google.com/run/docs/quickstarts",
+     "url": "https://docs.cloud.google.com/run/docs/quickstarts?hl=pt-br",
      "tipo": "tutorial",
-     "idioma": "en",
+     "idioma": "pt-BR",
      "gratuito": "sim",
      "nota": "Os quickstarts oficiais do Cloud Run: publicar um serviço a partir do código ou de uma imagem, e funções.",
-     "verificado_em": "2026-11-20"
+     "verificado_em": "2026-11-30"
     },
     {
      "titulo": "Learn how to create an Amazon ECS Linux task for the Fargate launch type",
      "fonte": "AWS",
-     "url": "https://docs.aws.amazon.com/AmazonECS/latest/developerguide/getting-started-fargate.html",
+     "url": "https://docs.aws.amazon.com/pt_br/AmazonECS/latest/developerguide/getting-started-fargate.html",
      "tipo": "tutorial",
-     "idioma": "en",
+     "idioma": "pt-BR",
      "gratuito": "sim",
      "nota": "Rodar um contêiner no ECS com Fargate, sem cuidar de servidor. Fargate não tem faixa gratuita: apague no fim.",
-     "verificado_em": "2026-11-20"
+     "verificado_em": "2026-11-30"
     },
     {
      "titulo": "Get started",
@@ -1451,6 +1451,16 @@
      "idioma": "pt-BR",
      "gratuito": "sim",
      "nota": "Para quando o Kubernetes entrar na conversa: lição visual do Ako com o cluster por dentro, em cenas animadas e um laboratório."
+    },
+    {
+     "titulo": "Aprenda as noções básicas do Kubernetes",
+     "fonte": "Kubernetes, documentação oficial",
+     "url": "https://kubernetes.io/pt-br/docs/tutorials/kubernetes-basics/",
+     "tipo": "tutorial",
+     "idioma": "pt-BR",
+     "gratuito": "sim",
+     "nota": "Tutorial oficial traduzido pela comunidade. Cria o cluster, faz o deploy de um app, expõe com um Service, escala e atualiza. Bom para começar antes do curso da Linux Foundation, que é em inglês.",
+     "verificado_em": "2026-11-30"
     },
     {
      "titulo": "Introduction to Kubernetes (LFS158)",
@@ -1596,22 +1606,22 @@
     {
      "titulo": "Getting started with the AWS CLI",
      "fonte": "AWS",
-     "url": "https://docs.aws.amazon.com/cli/latest/userguide/cli-chap-getting-started.html",
+     "url": "https://docs.aws.amazon.com/pt_br/cli/latest/userguide/cli-chap-getting-started.html",
      "tipo": "documentação",
-     "idioma": "en",
+     "idioma": "pt-BR",
      "gratuito": "sim",
      "nota": "Instalar e configurar a AWS CLI, com login por SSO ou credenciais temporárias.",
-     "verificado_em": "2026-11-20"
+     "verificado_em": "2026-11-30"
     },
     {
      "titulo": "Install the gcloud CLI",
      "fonte": "Google Cloud",
-     "url": "https://docs.cloud.google.com/sdk/docs/install-sdk",
+     "url": "https://docs.cloud.google.com/sdk/docs/install-sdk?hl=pt-br",
      "tipo": "documentação",
-     "idioma": "en",
+     "idioma": "pt-BR",
      "gratuito": "sim",
      "nota": "Instalar a gcloud CLI, fazer login e escolher o projeto padrão.",
-     "verificado_em": "2026-11-20"
+     "verificado_em": "2026-11-30"
     },
     {
      "titulo": "Moto",
@@ -1646,12 +1656,12 @@
     {
      "titulo": "Setting up DynamoDB local",
      "fonte": "AWS",
-     "url": "https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/DynamoDBLocal.html",
+     "url": "https://docs.aws.amazon.com/pt_br/amazondynamodb/latest/developerguide/DynamoDBLocal.html",
      "tipo": "ferramenta",
-     "idioma": "en",
+     "idioma": "pt-BR",
      "gratuito": "sim",
      "nota": "Versão do DynamoDB para rodar no seu computador, em Java ou em imagem Docker, feita pela própria AWS.",
-     "verificado_em": "2026-11-20"
+     "verificado_em": "2026-11-30"
     },
     {
      "titulo": "gcloud beta emulators",
@@ -1666,22 +1676,22 @@
     {
      "titulo": "Use Firestore emulator locally",
      "fonte": "Google Cloud",
-     "url": "https://docs.cloud.google.com/firestore/native/docs/emulator",
+     "url": "https://docs.cloud.google.com/firestore/native/docs/emulator?hl=pt-br",
      "tipo": "ferramenta",
-     "idioma": "en",
+     "idioma": "pt-BR",
      "gratuito": "sim",
      "nota": "Firestore rodando na memória do seu computador, para testar o código sem conta. Os dados somem quando o emulador para.",
-     "verificado_em": "2026-11-20"
+     "verificado_em": "2026-11-30"
     },
     {
      "titulo": "Testing apps locally with the emulator",
      "fonte": "Google Cloud",
-     "url": "https://docs.cloud.google.com/pubsub/docs/emulator",
+     "url": "https://docs.cloud.google.com/pubsub/docs/emulator?hl=pt-br",
      "tipo": "ferramenta",
-     "idioma": "en",
+     "idioma": "pt-BR",
      "gratuito": "sim",
      "nota": "Emulador do Pub/Sub, o serviço de filas e mensagens do Google Cloud, instalado pela própria gcloud CLI.",
-     "verificado_em": "2026-11-20"
+     "verificado_em": "2026-11-30"
     }
    ]
   },
@@ -1918,22 +1928,22 @@
     {
      "titulo": "What is Amazon CloudWatch?",
      "fonte": "AWS",
-     "url": "https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/WhatIsCloudWatch.html",
+     "url": "https://docs.aws.amazon.com/pt_br/AmazonCloudWatch/latest/monitoring/WhatIsCloudWatch.html",
      "tipo": "documentação",
-     "idioma": "en",
+     "idioma": "pt-BR",
      "gratuito": "sim",
      "nota": "Métricas, logs e alarmes na AWS.",
-     "verificado_em": "2026-11-20"
+     "verificado_em": "2026-11-30"
     },
     {
      "titulo": "Cloud Monitoring overview",
      "fonte": "Google Cloud",
-     "url": "https://docs.cloud.google.com/monitoring/docs/monitoring-overview",
+     "url": "https://docs.cloud.google.com/monitoring/docs/monitoring-overview?hl=pt-br",
      "tipo": "documentação",
-     "idioma": "en",
+     "idioma": "pt-BR",
      "gratuito": "sim",
      "nota": "Métricas, dashboards e alertas no Google Cloud.",
-     "verificado_em": "2026-11-20"
+     "verificado_em": "2026-11-30"
     },
     {
      "titulo": "Observabilidade: logs, métricas e traces",
@@ -2049,32 +2059,32 @@
     {
      "titulo": "Managing your costs with AWS Budgets",
      "fonte": "AWS",
-     "url": "https://docs.aws.amazon.com/cost-management/latest/userguide/budgets-managing-costs.html",
+     "url": "https://docs.aws.amazon.com/pt_br/cost-management/latest/userguide/budgets-managing-costs.html",
      "tipo": "documentação",
-     "idioma": "en",
+     "idioma": "pt-BR",
      "gratuito": "sim",
-     "nota": "Como criar um budget e receber e-mail quando o gasto passar do limite.",
-     "verificado_em": "2026-11-20"
+     "nota": "Como criar um budget e receber e-mail quando o gasto passar do limite. Em português por tradução automática da própria AWS.",
+     "verificado_em": "2026-11-30"
     },
     {
      "titulo": "Create, edit, or delete budgets and budget alerts",
      "fonte": "Google Cloud",
-     "url": "https://docs.cloud.google.com/billing/docs/how-to/budgets",
+     "url": "https://docs.cloud.google.com/billing/docs/how-to/budgets?hl=pt-br",
      "tipo": "documentação",
-     "idioma": "en",
+     "idioma": "pt-BR",
      "gratuito": "sim",
      "nota": "Como criar um orçamento com alertas no Google Cloud. O alerta avisa, mas não bloqueia o gasto.",
-     "verificado_em": "2026-11-20"
+     "verificado_em": "2026-11-30"
     },
     {
      "titulo": "Shared Responsibility Model",
      "fonte": "AWS",
-     "url": "https://aws.amazon.com/compliance/shared-responsibility-model/",
+     "url": "https://aws.amazon.com/pt/compliance/shared-responsibility-model/",
      "tipo": "artigo",
-     "idioma": "en",
+     "idioma": "pt-BR",
      "gratuito": "sim",
      "nota": "O que a AWS protege e o que fica com você, com exemplos por tipo de serviço.",
-     "verificado_em": "2026-11-20"
+     "verificado_em": "2026-11-30"
     }
    ]
   },
@@ -2251,22 +2261,22 @@
     {
      "titulo": "AWS Certified Cloud Practitioner",
      "fonte": "AWS",
-     "url": "https://aws.amazon.com/certification/certified-cloud-practitioner/",
+     "url": "https://aws.amazon.com/pt/certification/certified-cloud-practitioner/",
      "tipo": "curso",
-     "idioma": "en",
+     "idioma": "pt-BR",
      "gratuito": "não, prova paga",
      "nota": "Certificação de entrada da AWS. A prova custa US$ 100 e é opcional: o estudo pode ser todo gratuito.",
-     "verificado_em": "2026-11-20"
+     "verificado_em": "2026-11-30"
     },
     {
      "titulo": "Cloud Digital Leader",
      "fonte": "Google Cloud",
-     "url": "https://cloud.google.com/learn/certification/cloud-digital-leader",
+     "url": "https://cloud.google.com/learn/certification/cloud-digital-leader?hl=pt-br",
      "tipo": "curso",
-     "idioma": "en",
+     "idioma": "pt-BR",
      "gratuito": "não, prova paga",
      "nota": "Certificação de entrada do Google Cloud. A prova custa US$ 99 mais impostos e é opcional: o estudo pode ser todo gratuito.",
-     "verificado_em": "2026-11-20"
+     "verificado_em": "2026-11-30"
     }
    ]
   }

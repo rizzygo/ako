@@ -786,6 +786,16 @@
      "verificado_em": "2026-10-17"
     },
     {
+     "titulo": "Material didático da Linux Essentials",
+     "fonte": "Linux Professional Institute (LPI)",
+     "url": "https://learning.lpi.org/pt/learning-materials/010-160/",
+     "tipo": "curso",
+     "idioma": "pt-BR",
+     "gratuito": "sim",
+     "nota": "O material oficial do LPI para a prova Linux Essentials, em português e de graça. Serve para estudar mesmo sem fazer a prova.",
+     "verificado_em": "2026-11-30"
+    },
+    {
      "titulo": "Certificação Linux Essentials",
      "fonte": "Linux Professional Institute (LPI)",
      "url": "https://www.lpi.org/our-certifications/linux-essentials-overview/",
@@ -1437,6 +1447,16 @@
      "nota": "Lição prática escrita para esta trilha, só pelo navegador: repositório, branch, commit, pull request e merge."
     },
     {
+     "titulo": "O GitHub também é sala de aula",
+     "fonte": "Rizzygo",
+     "url": "https://rizzygo.com.br/melhores-repositorios-github",
+     "tipo": "artigo",
+     "idioma": "pt-BR",
+     "gratuito": "sim, com cadastro gratuito",
+     "nota": "Artigo da Rizzygo com 16 repositórios abertos para estudar, como avaliar um repositório em cinco minutos e onde treinar o primeiro pull request.",
+     "verificado_em": "2026-11-30"
+    },
+    {
      "titulo": "Git e GitHub",
      "fonte": "Curso em Vídeo",
      "url": "https://www.cursoemvideo.com/curso/curso-de-git-e-github/",
@@ -1993,6 +2013,16 @@
      "idioma": "pt-BR",
      "gratuito": "sim",
      "nota": "Lição escrita para esta trilha: escolher um problema real, cortar até a primeira versão, organizar o repositório, escrever o README, publicar e montar o perfil."
+    },
+    {
+     "titulo": "O GitHub também é sala de aula",
+     "fonte": "Rizzygo",
+     "url": "https://rizzygo.com.br/melhores-repositorios-github",
+     "tipo": "artigo",
+     "idioma": "pt-BR",
+     "gratuito": "sim, com cadastro gratuito",
+     "nota": "Artigo da Rizzygo com repositórios para achar ideia de projeto, como listas de APIs gratuitas, e um passo a passo para estudar um repositório em vez de só dar estrela.",
+     "verificado_em": "2026-11-30"
     },
     {
      "titulo": "Documentação do GitHub Pages",
