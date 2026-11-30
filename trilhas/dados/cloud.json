@@ -1444,6 +1444,16 @@
      "verificado_em": "2026-11-20"
     },
     {
+     "titulo": "Aprenda as noções básicas do Kubernetes",
+     "fonte": "Kubernetes, documentação oficial",
+     "url": "https://kubernetes.io/pt-br/docs/tutorials/kubernetes-basics/",
+     "tipo": "tutorial",
+     "idioma": "pt-BR",
+     "gratuito": "sim",
+     "nota": "Tutorial oficial traduzido pela comunidade. Cria o cluster, faz o deploy de um app, expõe com um Service, escala e atualiza. Bom para começar antes do curso da Linux Foundation, que é em inglês.",
+     "verificado_em": "2026-11-30"
+    },
+    {
      "titulo": "Introduction to Kubernetes (LFS158)",
      "fonte": "Linux Foundation",
      "url": "https://training.linuxfoundation.org/training/introduction-to-kubernetes/",

@@ -273,12 +273,12 @@
     {
      "titulo": "What is acceptance criteria?",
      "fonte": "Atlassian",
-     "url": "https://www.atlassian.com/work-management/project-management/acceptance-criteria",
+     "url": "https://www.atlassian.com/br/work-management/project-management/acceptance-criteria",
      "tipo": "artigo",
-     "idioma": "en",
+     "idioma": "pt-BR",
      "gratuito": "sim",
      "nota": "Definição de critério de aceite, exemplos e dicas para escrever.",
-     "verificado_em": "2026-11-12"
+     "verificado_em": "2026-11-30"
     },
     {
      "titulo": "Spec Kit",

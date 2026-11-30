@@ -786,6 +786,16 @@
      "verificado_em": "2026-10-17"
     },
     {
+     "titulo": "Material didático da Linux Essentials",
+     "fonte": "Linux Professional Institute (LPI)",
+     "url": "https://learning.lpi.org/pt/learning-materials/010-160/",
+     "tipo": "curso",
+     "idioma": "pt-BR",
+     "gratuito": "sim",
+     "nota": "O material oficial do LPI para a prova Linux Essentials, em português e de graça. Serve para estudar mesmo sem fazer a prova.",
+     "verificado_em": "2026-11-30"
+    },
+    {
      "titulo": "Certificação Linux Essentials",
      "fonte": "Linux Professional Institute (LPI)",
      "url": "https://www.lpi.org/our-certifications/linux-essentials-overview/",
