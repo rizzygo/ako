@@ -31,9 +31,10 @@ Cada pasta é uma funcionalidade completa. Para mexer numa fatia, leia o `AGENTS
 ```sh
 scripts/validar   # trilhas, mapas, lições, JavaScript, segredos e tamanho dos AGENTS.md
 scripts/previa    # prévia local em http://localhost:8000, igual ao Cloudflare Pages
+python3 scripts/links.py   # links externos ainda abrem? Precisa de internet aberta
 ```
 
-O CI (`.github/workflows/validar.yml`) roda o mesmo `scripts/validar`. Confira a prévia no computador, no celular e no modo escuro antes de pedir revisão.
+O CI (`.github/workflows/validar.yml`) roda o mesmo `scripts/validar`. O `links.yml` roda o `scripts/links.py` toda segunda e em PR de conteúdo: link novo só entra se abrir. Confira a prévia no computador, no celular e no modo escuro antes de pedir revisão.
 
 ## Regras
 

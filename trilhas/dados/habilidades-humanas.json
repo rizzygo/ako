@@ -510,14 +510,14 @@
      "verificado_em": "2026-11-12"
     },
     {
-     "titulo": "Comunicação Empresarial",
+     "titulo": "Comunicação Escrita: Ortografia, Gramática e Texto",
      "fonte": "Fundação Bradesco, Escola Virtual",
-     "url": "https://www.ev.org.br/cursos/comunicacao-empresarial",
+     "url": "https://www.ev.org.br/cursos/comunicacao_escrita",
      "tipo": "curso",
      "idioma": "pt-BR",
      "gratuito": "sim, precisa criar conta",
-     "nota": "Curso de 12 horas para se comunicar melhor por escrito e falando no ambiente de trabalho.",
-     "verificado_em": "2026-11-12"
+     "nota": "Curso de 16 horas para escrever com clareza: gramática, coesão, pontuação e como montar o texto pensando em quem vai ler.",
+     "verificado_em": "2026-11-30"
     }
    ]
   },
@@ -633,16 +633,6 @@
      "idioma": "pt-BR",
      "gratuito": "sim",
      "nota": "A lição tem uma parte sobre reuniões: como se preparar, o que falar na daily e como encerrar com próximos passos."
-    },
-    {
-     "titulo": "Comunicação Empresarial",
-     "fonte": "Fundação Bradesco, Escola Virtual",
-     "url": "https://www.ev.org.br/cursos/comunicacao-empresarial",
-     "tipo": "curso",
-     "idioma": "pt-BR",
-     "gratuito": "sim, precisa criar conta",
-     "nota": "Curso de 12 horas de comunicação no trabalho, com uma parte de comunicação oral.",
-     "verificado_em": "2026-11-12"
     }
    ]
   },

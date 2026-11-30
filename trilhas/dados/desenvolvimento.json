@@ -399,14 +399,14 @@
      "nota": "Referência de propriedades, seletores e layout."
     },
     {
-     "titulo": "Crie um site simples usando HTML, CSS e JavaScript",
-     "fonte": "Fundação Bradesco, Escola Virtual",
-     "url": "https://www.ev.org.br/cursos/crie-um-site-simples-usando-html-css-e-javascript",
+     "titulo": "Curso HTML5 e CSS3, módulo 1",
+     "fonte": "Curso em Vídeo (Gustavo Guanabara)",
+     "url": "https://www.cursoemvideo.com/curso/html5-css3-modulo1/",
      "tipo": "curso",
      "idioma": "pt-BR",
-     "gratuito": "sim, precisa criar conta",
-     "nota": "Curso de 2 horas, para iniciantes, sobre as partes de um site e as ferramentas para montar um.",
-     "verificado_em": "2026-11-12"
+     "gratuito": "sim, precisa criar conta; certificado pago",
+     "nota": "Primeiro de cinco módulos, para quem começa do zero: como a internet funciona, as primeiras tags, imagens e o começo do CSS. Usa VS Code e Chrome, com exercícios.",
+     "verificado_em": "2026-11-30"
     }
    ]
   },
@@ -794,19 +794,19 @@
      "verificado_em": "2026-11-12"
     },
     {
-     "titulo": "Administrando Banco de Dados",
-     "fonte": "Fundação Bradesco, Escola Virtual",
-     "url": "https://www.ev.org.br/cursos/administrando-banco-de-dados",
+     "titulo": "MySQL",
+     "fonte": "Curso em Vídeo (Gustavo Guanabara)",
+     "url": "https://www.cursoemvideo.com/curso/mysql/",
      "tipo": "curso",
      "idioma": "pt-BR",
-     "gratuito": "sim, precisa criar conta",
-     "nota": "Curso de 15 horas, mais puxado, sobre modelos de dados, tabelas e SQL. Bom depois do SQLBolt.",
-     "verificado_em": "2026-11-12"
+     "gratuito": "sim, precisa criar conta; certificado pago",
+     "nota": "Curso para iniciantes: criar banco e tabelas, INSERT, UPDATE, DELETE, SELECT, modelo relacional, chave estrangeira e JOIN. Bom depois do SQLBolt, para praticar num banco de verdade.",
+     "verificado_em": "2026-11-30"
     },
     {
      "titulo": "OWASP Top 10",
      "fonte": "OWASP",
-     "url": "https://owasp.org/www-project-top-ten/",
+     "url": "https://owasp.org/projects/top-ten",
      "tipo": "referência",
      "idioma": "en",
      "gratuito": "sim",

@@ -157,7 +157,7 @@
         {
          "titulo": "Get started",
          "fonte": "Docker Docs",
-         "url": "https://docs.docker.com/get-started/",
+         "url": "https://docs.docker.com/learn/",
          "idioma": "en"
         }
        ]
@@ -498,7 +498,7 @@
         {
          "titulo": "OWASP Top 10",
          "fonte": "OWASP",
-         "url": "https://owasp.org/www-project-top-ten/",
+         "url": "https://owasp.org/projects/top-ten",
          "idioma": "en"
         }
        ]
@@ -523,7 +523,7 @@
         {
          "titulo": "Get started",
          "fonte": "Docker Docs",
-         "url": "https://docs.docker.com/get-started/",
+         "url": "https://docs.docker.com/learn/",
          "idioma": "en"
         }
        ]
@@ -1015,7 +1015,7 @@
         {
          "titulo": "OWASP Top 10",
          "fonte": "OWASP",
-         "url": "https://owasp.org/www-project-top-ten/",
+         "url": "https://owasp.org/projects/top-ten",
          "idioma": "en"
         }
        ]
