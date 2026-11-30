@@ -190,7 +190,8 @@
          "url": "https://kubernetes.io/pt-br/docs/tutorials/kubernetes-basics/",
          "idioma": "pt-BR"
         }
-       ]
+       ],
+       "licao": "kubernetes-na-colmeia.html"
       }
      ]
     },
