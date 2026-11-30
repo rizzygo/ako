@@ -18,6 +18,7 @@ import re
 import subprocess
 import sys
 import urllib.error
+import urllib.parse
 import urllib.request
 from pathlib import Path
 
@@ -41,6 +42,9 @@ ERRO_NO_TITULO = re.compile(r"\b404\b|not found|página não encontrada|page not
 
 # Sites que recusam robô (403/429/999) mesmo com o link certo. Conferir à mão de vez em quando.
 RECUSA_ROBO = {403, 429, 999}
+# Sites que derrubam a conexão de servidores fora do Brasil (o GitHub Actions roda nos EUA).
+# Abrem normal no navegador; conferidos à mão em 30/11/2026.
+SO_NO_NAVEGADOR = re.compile(r"(^|\.)gov\.br/")
 
 AGENTE = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130 Safari/537.36"
 
@@ -68,13 +72,28 @@ def abrir(url, metodo="GET"):
         return r.status, r.geturl(), corpo
 
 
+def conferir_youtube(url):
+    """O YouTube responde 200 até para vídeo apagado. O oEmbed diz se o vídeo ou a playlist existe."""
+    try:
+        status, _, corpo = abrir("https://www.youtube.com/oembed?format=json&url=" + urllib.parse.quote(url, safe=""))
+        titulo = re.search(rb'"title":"(.*?)"', corpo)
+        return url, "ok", str(status), url, titulo.group(1).decode("unicode_escape") if titulo else ""
+    except urllib.error.HTTPError as e:
+        return url, "quebrado", str(e.code), url, "vídeo ou playlist indisponível"
+    except Exception as e:
+        return url, "morto", "", "", type(e).__name__
+
+
 def conferir(url):
     try:
         status, final, corpo = abrir(url)
     except urllib.error.HTTPError as e:
         status, final, corpo = e.code, e.geturl() or url, b""
     except Exception as e:  # domínio morto, timeout, TLS
-        return url, "morto", "", "", type(e).__name__
+        situacao = "robo" if SO_NO_NAVEGADOR.search(url) else "morto"
+        return url, situacao, "", "", type(e).__name__
+    if "youtube.com/" in url:
+        return conferir_youtube(url)
     titulo = ""
     m = re.search(rb"<title[^>]*>(.*?)</title>", corpo, re.I | re.S)
     if m:

@@ -530,7 +530,7 @@
     {
      "titulo": "Get started",
      "fonte": "Docker Docs",
-     "url": "https://docs.docker.com/get-started/",
+     "url": "https://docs.docker.com/learn/",
      "tipo": "tutorial",
      "idioma": "en",
      "gratuito": "sim",
@@ -942,7 +942,7 @@
     {
      "titulo": "OWASP Top 10 CI/CD Security Risks",
      "fonte": "OWASP",
-     "url": "https://owasp.org/www-project-top-10-ci-cd-security-risks/",
+     "url": "https://owasp.org/projects/top-10-cicd-security-risks",
      "tipo": "artigo",
      "idioma": "en",
      "gratuito": "sim",
@@ -1474,7 +1474,7 @@
     {
      "titulo": "Incident Response Documentation",
      "fonte": "PagerDuty",
-     "url": "https://response.pagerduty.com/",
+     "url": "https://docs.pagerduty.com/ops-guides/incident-response-guide",
      "tipo": "documentação",
      "idioma": "en",
      "gratuito": "sim",
@@ -1855,7 +1855,7 @@
     {
      "titulo": "Open Policy Agent",
      "fonte": "OPA, projeto da CNCF",
-     "url": "https://www.openpolicyagent.org/docs/latest/",
+     "url": "https://www.openpolicyagent.org/docs",
      "tipo": "documentação",
      "idioma": "en",
      "gratuito": "sim",
@@ -1875,7 +1875,7 @@
     {
      "titulo": "OWASP Top 10 CI/CD Security Risks",
      "fonte": "OWASP",
-     "url": "https://owasp.org/www-project-top-10-ci-cd-security-risks/",
+     "url": "https://owasp.org/projects/top-10-cicd-security-risks",
      "tipo": "artigo",
      "idioma": "en",
      "gratuito": "sim",
@@ -1976,7 +1976,7 @@
     {
      "titulo": "DORA's software delivery performance metrics",
      "fonte": "DORA, Google Cloud",
-     "url": "https://dora.dev/guides/dora-metrics-four-keys/",
+     "url": "https://dora.dev/guides/dora-metrics/",
      "tipo": "artigo",
      "idioma": "en",
      "gratuito": "sim",
