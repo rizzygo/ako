@@ -649,6 +649,15 @@
    "pergunta_ako": "O Kubernetes corrige sozinho quando algo sai do estado desejado. Onde mais na sua vida um \"loop de reconciliação\" ajudaria?",
    "recursos": [
     {
+     "titulo": "Kubernetes na colmeia",
+     "fonte": "Ako",
+     "url": "./materiais/kubernetes-na-colmeia.html",
+     "tipo": "lição",
+     "idioma": "pt-BR",
+     "gratuito": "sim",
+     "nota": "Lição visual do Ako: onze cenas animadas do cluster por dentro e um laboratório para apagar Pods, derrubar nodes e trocar de versão."
+    },
+    {
      "titulo": "Aprenda as noções básicas do Kubernetes",
      "fonte": "Kubernetes",
      "url": "https://kubernetes.io/pt-br/docs/tutorials/kubernetes-basics/",

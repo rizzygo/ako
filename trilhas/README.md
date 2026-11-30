@@ -77,6 +77,7 @@ O Ako escreve lições próprias em português, na pasta [materiais](materiais),
 | [Seu primeiro projeto no GitHub, do zero ao link](materiais/primeiro-projeto.html) | Seu primeiro projeto no GitHub |
 | [Platform Engineering: onde DevOps e SRE se encontram](materiais/platform-engineering.html) | DevOps, SRE e Platform Engineering |
 | [Plataforma como produto: clientes, golden paths e portal](materiais/plataforma-como-produto.html) | Plataforma como produto interno e Golden paths |
+| [Kubernetes na colmeia](materiais/kubernetes-na-colmeia.html) | Kubernetes: o essencial (e Funções e contêineres gerenciados, na Cloud) |
 | [SLI, SLO e error budget, com contas](materiais/slo-e-error-budget.html) | SLI, SLO e error budget |
 | [Incidentes e postmortem sem culpa](materiais/incidentes-e-postmortem.html) | Incidentes e postmortem sem culpa |
 | [Qual é o B.O.? Entender o problema antes do código](materiais/qual-e-o-bo.html) | Qual é o B.O.?, Perguntar e escutar, Do pedido à spec e o projeto final da Desenvolvimento |
