@@ -319,7 +319,7 @@
   /* ---------- materiais ---------- */
   function pago(r) { return /^não/.test(r.gratuito || ''); }
   /* Etiqueta de cada material: conteúdo próprio da Rizzygo, gratuito de outra fonte ou pago. */
-  function proprio(r) { return /^(\.\/materiais\/|\.\.\/favos\/|\.\/\?trilha=)/.test(r.url || '') || /^(Ako|Favos)\b/.test(r.fonte || ''); }
+  function proprio(r) { return /^(\.\/materiais\/|\.\.\/favos\/|\.\/\?trilha=)/.test(r.url || '') || /^(Ako|Favos|Rizzygo)\b/.test(r.fonte || ''); }
   function etiquetaRecurso(r) {
     if (pago(r)) return '<span class="etiqueta pago">Pago</span>';
     if (proprio(r)) return '<span class="etiqueta ambar">Conteúdo Rizzygo</span>';

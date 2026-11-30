@@ -248,6 +248,16 @@
      "nota": "Lição em português do Ako: o problema que a plataforma resolve, os papéis de DevOps, SRE e plataforma, e um exercício para mapear o toil de um time."
     },
     {
+     "titulo": "O GitHub também é sala de aula",
+     "fonte": "Rizzygo",
+     "url": "https://rizzygo.com.br/melhores-repositorios-github",
+     "tipo": "artigo",
+     "idioma": "pt-BR",
+     "gratuito": "sim, com cadastro gratuito",
+     "nota": "Artigo da Rizzygo com 16 repositórios para estudar DevOps, SRE e Platform Engineering, sete com material em português.",
+     "verificado_em": "2026-11-30"
+    },
+    {
      "titulo": "CNCF Platforms White Paper",
      "fonte": "CNCF, grupo TAG App Delivery",
      "url": "https://tag-app-delivery.cncf.io/whitepapers/platforms/",

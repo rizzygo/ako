@@ -1000,6 +1000,16 @@
      "verificado_em": "2026-11-12"
     },
     {
+     "titulo": "O GitHub também é sala de aula",
+     "fonte": "Rizzygo",
+     "url": "https://rizzygo.com.br/melhores-repositorios-github",
+     "tipo": "artigo",
+     "idioma": "pt-BR",
+     "gratuito": "sim, com cadastro gratuito",
+     "nota": "Artigo da Rizzygo com repositórios abertos para fazer a primeira contribuição em open source e o que conferir antes de estudar um repositório.",
+     "verificado_em": "2026-11-30"
+    },
+    {
      "titulo": "Primeiros passos no GitHub",
      "fonte": "Ako",
      "url": "./materiais/primeiros-passos-github.html",
