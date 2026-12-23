@@ -2,7 +2,7 @@
  "id": "desenvolvimento",
  "titulo": "Desenvolvimento",
  "versao": 1,
- "descricao": "Do entender o B.O. até um site com API, banco e testes publicado de graça. HTML, CSS, JavaScript, HTTP, SQL, testes, code review e arquitetura para trabalhar junto com IA. Termina no projeto \"Qual é o B.O.?\".",
+ "descricao": "Entender o B.O., montar um site com API, banco e testes e publicar de graça. HTML, CSS, JavaScript, HTTP, SQL, testes, code review e arquitetura para trabalhar junto com IA. Termina no projeto \"Qual é o B.O.?\".",
  "cor": "#16855A",
  "inicio": {
   "titulo": "Antes do código, o B.O.",
