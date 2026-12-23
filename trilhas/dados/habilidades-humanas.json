@@ -2,11 +2,11 @@
  "id": "habilidades-humanas",
  "titulo": "Habilidades humanas",
  "versao": 1,
- "descricao": "Entender o problema, comunicar, dar feedback, segurar a emoção sob pressão, priorizar e ensinar. A parte humana que toda área de TI usa, com uma pergunta para cada cargo, do júnior à gestão.",
+ "descricao": "Entender o problema, comunicar, dar feedback, segurar a emoção sob pressão, priorizar e ensinar. A parte humana que toda área de TI usa, com uma pergunta para cada cargo, seja júnior, sênior ou gestão.",
  "cor": "#A3266A",
  "inicio": {
   "titulo": "Quase todo B.O. começa numa conversa.",
-  "lead": "Entender o que a pessoa precisa, explicar o que você fez, dar e receber feedback, manter a cabeça no lugar num incidente e dizer não sem queimar a ponte. Toda trilha do Ako passa por aqui. Cada tópico traz uma pergunta para a sua altura, do júnior à gestão, porque o problema muda com o cargo.",
+  "lead": "Entender o que a pessoa precisa, explicar o que você fez, dar e receber feedback, manter a cabeça no lugar num incidente e dizer não sem queimar a ponte. Toda trilha do Ako passa por aqui. Cada tópico traz uma pergunta para a sua altura, seja júnior, sênior ou gestão, porque o problema muda com o cargo.",
   "mini_mapa": [
    "Entender o B.O.",
    "Comunicar",
@@ -228,7 +228,7 @@
      "tipo": "lição",
      "idioma": "pt-BR",
      "gratuito": "sim",
-     "nota": "Lição do Ako: o mesmo pedido visto em seis cargos, do júnior à gestão, e um roteiro de perguntas para usar amanhã."
+     "nota": "Lição do Ako: o mesmo pedido visto em seis cargos, entre júnior e gestão, e um roteiro de perguntas para usar amanhã."
     },
     {
      "titulo": "Skill entender-o-problema",
